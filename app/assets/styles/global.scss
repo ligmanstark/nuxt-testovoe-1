@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1440px;
+  margin: auto;
+  padding: 0;
+}
+
+.wrapper {
+  margin: 0 60px;
+}
+
+@media (width <= 768px) {
+  .wrapper {
+    margin: 0 20px;
+  }
+}
+
+.golos-text-400 {
+  font-family: 'Golos Text', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.golos-text-500 {
+  font-family: 'Golos Text', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: medium;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+li,
+span {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}

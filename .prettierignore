@@ -1,0 +1,16 @@
+node_modules
+dist
+.nuxt
+.output
+coverage
+*.d.ts
+eslint.config.mjs
+.git
+.DS_Store
+*.log
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+.prettierrc.mjs
+tsconfig.json
+stylelint.config.mjs
